@@ -67,7 +67,15 @@ My group studies reliable, efficient, and trustworthy methods for building and e
 
 ## News
 
-<div class="yuan-news-box" aria-label="News">
+<div class="yuan-news-box" role="region" aria-label="News" tabindex="0">
+  <div class="yuan-news-item">
+    <div class="yuan-news-date">Dec, 2026</div>
+    <div class="yuan-news-text">1 paper has been accepted to ICLR 2027.</div>
+  </div>
+  <div class="yuan-news-item">
+    <div class="yuan-news-date">Nov, 2026</div>
+    <div class="yuan-news-text">1 paper has been accepted to EACL 2027.</div>
+  </div>
   <div class="yuan-news-item">
     <div class="yuan-news-date">Nov, 2026</div>
     <div class="yuan-news-text">2 papers have been accepted by WSDM 2027.</div>
