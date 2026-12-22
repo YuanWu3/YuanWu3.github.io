@@ -31,7 +31,7 @@ nav_order: 3
 
 ### Undergraduate Students
 
-- **Zhongru Chen** — Undergraduate student, 2023–.
+- **Zhongru Chen** — Undergraduate student, 2023–; 1 ICLR.
 - **Huangchen Xu** — Undergraduate student, 2024–; 1 EMNLP.
 - **Yishan Zheng** — Undergraduate student, 2024–.
 - **Zheyu Xie** — Undergraduate student, 2024–.
