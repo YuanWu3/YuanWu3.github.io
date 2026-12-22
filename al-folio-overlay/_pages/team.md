@@ -21,7 +21,7 @@ nav_order: 3
 
 ### Master Students
 
-- **Zhiyuan Li** — Master student, 2024–; 1 Neurocomputing, 1 ACL.
+- **Zhiyuan Li** — Master student, 2024–; 1 Neurocomputing, 1 ACL, 1 WSDM.
 - **Haiqi Yang** — Master student, 2024–; 1 ACL.
 - **Jialin Li** — Master student, 2024–.
 - **Linyuan Gao** — Master student, 2025–.
