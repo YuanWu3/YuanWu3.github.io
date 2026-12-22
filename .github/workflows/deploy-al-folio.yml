@@ -141,7 +141,7 @@ jobs:
               'VCIFBench: Evaluating Complex Instruction Following for Video Understanding': '+',
               'From Isolation to Alignment: Unified LoRA for Efficient Multi-Task Learning': '+',
               'Decomposing Prompts into Reusable Scaffolds and Task-Specific Residuals': '+',
-              'RPCBench: A Benchmark for Proactive Premise Critique in LLM-based Recommendation': '',
+              'RPCBench: A Benchmark for Proactive Premise Critique in LLM-based Recommendation': '+',
           }
 
           def mark_yuan_in_segment(segment, marker):
