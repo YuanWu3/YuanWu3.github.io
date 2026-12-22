@@ -115,10 +115,13 @@ nav.navbar {
 
 /* Homepage News section. */
 .yuan-news-box {
-  max-height: 260px;
+  --news-row-height: 2.65rem;
+  max-height: calc(5 * var(--news-row-height));
   overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-gutter: stable;
   margin: 0.75rem 0 2rem 0;
-  padding: 0.25rem 1.25rem 0.25rem 0;
+  padding: 0 1.25rem 0 0;
   border-right: 1px solid rgba(0, 0, 0, 0.04);
   scrollbar-width: auto;
 }
@@ -132,7 +135,7 @@ nav.navbar {
 }
 
 .yuan-news-box::-webkit-scrollbar-thumb {
-  background: rgba(0, 0, 0, 0.35);
+  background: var(--global-text-color-light, #777);
   border-radius: 8px;
 }
 
@@ -141,6 +144,9 @@ nav.navbar {
   grid-template-columns: 150px minmax(0, 1fr);
   column-gap: 1.75rem;
   align-items: start;
+  box-sizing: border-box;
+  min-height: var(--news-row-height);
+  line-height: 1.45;
   padding: 0.55rem 0;
 }
 
@@ -157,7 +163,7 @@ nav.navbar {
 
 @media (max-width: 767px) {
   .yuan-news-box {
-    max-height: 280px;
+    --news-row-height: 4.5rem;
     padding-right: 0.75rem;
   }
 
