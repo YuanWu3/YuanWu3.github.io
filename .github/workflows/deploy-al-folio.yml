@@ -140,6 +140,8 @@ jobs:
               'How Robust is OCR-Reasoning? Evaluating OCR-Reasoning Robustness of Vision-Language Models under Visual Perturbations': '+',
               'VCIFBench: Evaluating Complex Instruction Following for Video Understanding': '+',
               'From Isolation to Alignment: Unified LoRA for Efficient Multi-Task Learning': '+',
+              'Decomposing Prompts into Reusable Scaffolds and Task-Specific Residuals': '+',
+              'RPCBench: A Benchmark for Proactive Premise Critique in LLM-based Recommendation': '',
           }
 
           def mark_yuan_in_segment(segment, marker):
