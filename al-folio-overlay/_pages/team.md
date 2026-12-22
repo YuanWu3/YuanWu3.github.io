@@ -12,7 +12,7 @@ nav_order: 3
 ### Ph.D. Students
 
 - **Jinnan Li** — Ph.D. student, 2023–, co-supervised with Prof. Yi Chang; 1 ACL, 1 WSDM.
-- **Yupeng Chang** — Ph.D. student, 2023–; 1 TIST, 1 EMNLP, 1 ICLR, 2 ACL.
+- **Yupeng Chang** — Ph.D. student, 2023–; 1 TIST, 1 EMNLP, 1 ICLR, 2 ACL, 1 EACL.
 - **Yue Zhou** — Ph.D. student, 2024–; 1 EMNLP.
 - **Gengxu Li** — Ph.D. student, 2025–; 2 EMNLP, 1 PRCV.
 - **Jinzhe Li** — Ph.D. student, 2025–, co-supervised with Prof. Yi Chang; 1 ACL, 2 EMNLP.
